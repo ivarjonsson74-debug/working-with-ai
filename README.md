@@ -20,7 +20,7 @@ Others deal with habits of the models. I sometimes ask a second model to read a 
 
 The teaching skills grew out of questions I have to answer when I plan a course. If a group hands in one excellent piece of work, what have I seen each student do? If I promise feedback on a draft, will the students have time to use it? What would I have to change in my own schedule to make that possible?
 
-There are twelve skills here. Each is a short set of instructions for an AI assistant. I’ve taken my personal settings out of the instructions. The examples below are invented so you can try a skill before giving it any of your own material.
+There are eleven skills here. Each is a short set of instructions for an AI assistant. I’ve taken my personal settings out of the instructions. The examples below are invented so you can try a skill before giving it any of your own material.
 
 ## Which one would help?
 
@@ -30,7 +30,6 @@ There are twelve skills here. Each is a short set of instructions for an AI assi
 - **[Guided Revision](skills/guided-revision/README.md)**. Find a passage by its opening words. See why a reader might stumble and how a small edit would sound in context. Choose whether to work through one change, review the whole draft or answer questions in your own words.
 - **[Cross-Model Review](skills/cross-model-review/README.md)**. A second model can spot a real counting error and still suggest the wrong number. Check each part against the source, keep the valid objection and set aside any replacement you can’t verify.
 - **[Source Reading Map](skills/source-reading-map/README.md)**. Start with the question you need to answer and the time you have. Find the passage most likely to change your mind. See which pages the assistant actually read and which it knows only from a contents page.
-- **[Reply to Reviewers](skills/reply-to-reviewers/README.md)**. Compare a journal response letter with the revised manuscript. Can the reviewer find the analysis the letter says you added? If it’s still a proposal, catch that before the letter goes out.
 
 ### Picking up work
 
@@ -66,7 +65,7 @@ Try a fictional case first. Keep private documents, unpublished reviews and iden
 
 ## About the examples
 
-The examples are invented. I tried the instructions on short sample tasks in ChatGPT, with and without the skills. Sometimes both answers did the job equally well. I haven’t tested automatic skill selection in Claude or measured effects on student learning. The guide to Two-Lane Assessment links to the university's explanation of the approach. The reply guide includes further reading on journal correspondence.
+The examples are invented. I tried the instructions on short sample tasks in ChatGPT, with and without the skills. Sometimes both answers did the job equally well. I haven’t tested automatic skill selection in Claude or measured effects on student learning. The guide to Two-Lane Assessment links to the university's explanation of the approach.
 
 ## Feedback
 
