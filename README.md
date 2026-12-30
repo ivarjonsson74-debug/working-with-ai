@@ -71,3 +71,11 @@ The examples are invented. I tried the instructions on short sample tasks in Cha
 ## Feedback
 
 If you try one, I’d like to hear where you had to step in. Which skill did you use, what were you trying to do and what did you have to tell the assistant a second time? A made-up example is fine. Please leave out personal details, student work and confidential material.
+
+## Reusing the skills
+
+You can share and adapt the original instructions, guides and examples in this collection under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) ([full terms](LICENSE)). This includes commercial use. When you share a copy or adaptation, credit the project, link to the licence and say what you changed. The licence does not cover third-party material linked from the guides.
+
+Here’s one way to credit a skill you’ve translated.
+
+> Translated from [Guided Revision](https://github.com/ivarjonsson74-debug/working-with-ai/tree/main/skills/guided-revision) by the Working with AI contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
